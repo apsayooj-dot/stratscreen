@@ -1,5 +1,5 @@
 {
-  "generated_date": "2026-12-24",
+  "generated_date": "2026-12-25",
   "methodology": "Fundamental valuation re-rating: Target Price = current EPS x fair sector-median P/E (bounded within 0.75x-1.5x of the stock's own P/E, capped at 12-40% potential upside, to avoid extreme/unreliable projections). Buy Price = current market price. Only profitable (positive EPS/PE), reasonably liquid (Market Cap > Rs 1,000 Cr) and quality (ROE >= 10%) companies are considered.",
   "disclaimer": "Educational/informational only. This is an automated, rules-based screen, NOT personalized investment advice and NOT a guarantee of returns. Past accuracy of a strategy does not predict future performance. Please do your own research and consult a SEBI-registered financial advisor before investing.",
   "stocks": [
@@ -56,24 +56,12 @@
       "name": "Force Motors Limited",
       "sector": "Consumer Cyclical",
       "buy_price": 26525,
-      "target_price": 36723.62,
+      "target_price": 36723.22,
       "potential_profit_pct": 38.45,
       "pe": 29.25,
       "fair_pe_used": 40.49,
       "roe": 29.33,
       "market_cap_cr": 34950.03
-    },
-    {
-      "symbol": "BRIGADE",
-      "name": "Brigade Enterprises Limited",
-      "sector": "Real Estate",
-      "buy_price": 543.45,
-      "target_price": 752.19,
-      "potential_profit_pct": 38.41,
-      "pe": 24.26,
-      "fair_pe_used": 33.58,
-      "roe": 11.08,
-      "market_cap_cr": 17725.29
     },
     {
       "symbol": "AJANTPHARM",
@@ -122,6 +110,18 @@
       "fair_pe_used": 18.79,
       "roe": 11.58,
       "market_cap_cr": 126607.5
+    },
+    {
+      "symbol": "BRIGADE",
+      "name": "Brigade Enterprises Limited",
+      "sector": "Real Estate",
+      "buy_price": 543.45,
+      "target_price": 746.82,
+      "potential_profit_pct": 37.42,
+      "pe": 24.44,
+      "fair_pe_used": 33.58,
+      "roe": 11.08,
+      "market_cap_cr": 17725.29
     },
     {
       "symbol": "ANANTRAJ",
@@ -217,7 +217,7 @@
       "pe": 33.39,
       "fair_pe_used": 45,
       "roe": 17.23,
-      "market_cap_cr": 67467.69
+      "market_cap_cr": 67480.76
     },
     {
       "symbol": "ECLERX",
@@ -260,8 +260,8 @@
       "name": "Maruti Suzuki India Limited",
       "sector": "Consumer Cyclical",
       "buy_price": 13231,
-      "target_price": 17322.84,
-      "potential_profit_pct": 30.93,
+      "target_price": 17322.43,
+      "potential_profit_pct": 30.92,
       "pe": 30.93,
       "fair_pe_used": 40.49,
       "roe": 12.89,
@@ -290,18 +290,6 @@
       "fair_pe_used": 45,
       "roe": 39.92,
       "market_cap_cr": 57160.62
-    },
-    {
-      "symbol": "GILLETTE",
-      "name": "Gillette India Limited",
-      "sector": "Consumer Defensive",
-      "buy_price": 7347.5,
-      "target_price": 9514.35,
-      "potential_profit_pct": 29.49,
-      "pe": 34.75,
-      "fair_pe_used": 45,
-      "roe": 61.14,
-      "market_cap_cr": 23941.99
     },
     {
       "symbol": "SHRIRAMFIN",
@@ -338,6 +326,18 @@
       "fair_pe_used": 28.2,
       "roe": 22.32,
       "market_cap_cr": 11687.71
+    },
+    {
+      "symbol": "GILLETTE",
+      "name": "Gillette India Limited",
+      "sector": "Consumer Defensive",
+      "buy_price": 7347.5,
+      "target_price": 9439.65,
+      "potential_profit_pct": 28.47,
+      "pe": 35.03,
+      "fair_pe_used": 45,
+      "roe": 61.14,
+      "market_cap_cr": 23941.99
     },
     {
       "symbol": "KAJARIACER",
